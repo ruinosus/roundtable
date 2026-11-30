@@ -1,10 +1,16 @@
 {
   "name": "roundtable",
-  "version": "0.2.0",
-  "description": "Protocolo de quem responde numa mesa redonda entre IAs: blocos fixos, discordar primeiro, voto, anexos rotulados ANEXO-N, sem usar memória pessoal.",
-  "author": { "name": "ruinosus" },
+  "version": "0.3.0",
+  "description": "Protocol for whoever answers in a roundtable between AIs: fixed blocks, disagree first, vote, attachments labelled ANEXO-N with a closing manifest, no personal memory.",
+  "author": {
+    "name": "ruinosus"
+  },
   "homepage": "https://github.com/ruinosus/roundtable",
   "repository": "https://github.com/ruinosus/roundtable",
   "license": "MIT",
-  "keywords": ["roundtable", "skills", "protocol", "roundtable"]
+  "keywords": [
+    "roundtable",
+    "skills",
+    "protocol"
+  ]
 }
