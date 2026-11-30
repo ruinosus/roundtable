@@ -1,12 +1,14 @@
 {
   "name": "roundtable",
-  "owner": { "name": "ruinosus" },
-  "description": "Mesa redonda entre IAs: o protocolo de quem responde (Claude.ai, ChatGPT, Codex).",
+  "owner": {
+    "name": "ruinosus"
+  },
+  "description": "Roundtable between AIs: the protocol for whoever answers (Claude.ai, ChatGPT, Codex).",
   "plugins": [
     {
       "name": "roundtable",
       "source": "./",
-      "description": "Skill roundtable-member: como responder numa mesa redonda (blocos fixos, discordar primeiro, voto, anexos rotulados ANEXO-N, sem usar memória pessoal)."
+      "description": "Skill roundtable-member: how to answer in a roundtable (fixed blocks, disagree first, vote, attachments labelled ANEXO-N with a closing manifest, no personal memory)."
     }
   ]
 }
