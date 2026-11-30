@@ -1,15 +1,15 @@
 # roundtable
 
-Uma skill só, `roundtable-member`: o protocolo de quem responde numa mesa redonda entre IAs (Claude.ai, ChatGPT, Codex). Quem modera pergunta, o dono decide no fim, os membros propõem.
+One skill, `roundtable-member`: the protocol for whoever answers in a roundtable between AIs (Claude.ai, ChatGPT, Codex). The moderator asks, the owner decides at the end, the members propose.
 
-O que a skill ensina: responder em blocos fixos (proposta, discordo de, detalhe, voto, três primeiras ações), rotular tudo que gerar como `ANEXO-N`, usar só o pacote de contexto da pergunta (nunca memórias pessoais), nunca inventar fato.
+What the skill teaches: answer in fixed blocks (proposal, I disagree with, detail, vote, first three actions), label everything generated as `ANEXO-N`, close with a small manifest that lists the attachments so nothing is lost, use only the question's context pack (never personal memory), and never invent facts. Answers are written in Brazilian Portuguese.
 
-## Instalar
+## Install
 
-Claude Code: `/plugin marketplace add ruinosus/roundtable` e `/plugin install roundtable --marketplace ruinosus/roundtable`.
+Claude Code: `/plugin marketplace add ruinosus/roundtable` and `/plugin install roundtable --marketplace ruinosus/roundtable`.
 
-Claude.ai: Customize, Plugins, Add marketplace, `ruinosus/roundtable`, com "Sync automatically".
+Claude.ai: Customize, Plugins, Add marketplace, `ruinosus/roundtable`, with "Sync automatically".
 
-Codex: `codex plugin marketplace add ruinosus/roundtable` e `codex plugin add roundtable@roundtable`.
+Codex: `codex plugin marketplace add ruinosus/roundtable` and `codex plugin add roundtable@roundtable`.
 
-Licença MIT.
+MIT license.
