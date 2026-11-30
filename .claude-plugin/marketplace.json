@@ -1,12 +1,12 @@
 {
-  "name": "mesa-redonda",
+  "name": "roundtable",
   "owner": { "name": "ruinosus" },
   "description": "Mesa redonda entre IAs: o protocolo de quem responde (Claude.ai, ChatGPT, Codex).",
   "plugins": [
     {
-      "name": "mesa-redonda",
+      "name": "roundtable",
       "source": "./",
-      "description": "Skill membro-da-mesa: como responder numa mesa redonda (blocos fixos, discordar primeiro, voto, anexos rotulados ANEXO-N, sem usar memória pessoal)."
+      "description": "Skill roundtable-member: como responder numa mesa redonda (blocos fixos, discordar primeiro, voto, anexos rotulados ANEXO-N, sem usar memória pessoal)."
     }
   ]
 }
