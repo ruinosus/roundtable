@@ -1,0 +1,10 @@
+{
+  "name": "mesa-redonda",
+  "version": "0.1.0",
+  "description": "Protocolo de quem responde numa mesa redonda entre IAs: blocos fixos, discordar primeiro, voto, anexos rotulados ANEXO-N, sem usar memória pessoal.",
+  "author": { "name": "ruinosus" },
+  "homepage": "https://github.com/ruinosus/mesa-redonda",
+  "repository": "https://github.com/ruinosus/mesa-redonda",
+  "license": "MIT",
+  "keywords": ["roundtable", "skills", "protocol", "mesa-redonda"]
+}
